@@ -1,0 +1,35 @@
+name: Sync upstream and rebuild marketplace
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Merge upstream
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add upstream https://github.com/DannyMac180/skills.git
+          git fetch upstream main
+          # If upstream edited marketplace.json, take their version; it gets rebuilt below.
+          git merge upstream/main -X theirs --no-edit -m "Merge upstream"
+
+      - name: Rebuild marketplace.json
+        run: |
+          pip install --quiet pyyaml
+          python3 scripts/build_marketplace.py
+          git add .claude-plugin/marketplace.json
+          git diff --cached --quiet || git commit -m "Add all skills to marketplace.json"
+
+      - run: git push origin HEAD:main
