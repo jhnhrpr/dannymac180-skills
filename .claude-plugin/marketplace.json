@@ -87,6 +87,97 @@
       "source": "./modsmith/templates/artifact-dashboard",
       "description": "A one-line summary of a shared Kanban artifact above the prompt, so several Claude sessions work from the same board. No model tokens.",
       "category": "productivity"
+    },
+    {
+      "name": "be-ambitious",
+      "source": "./be-ambitious",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Turn a task or prompt into a deeper version of itself, not a bigger one. Before rewriting, say what a top professional in the field would do that the user isn't asking for, the rawest source material they would start from, the specific methods and tools they would use, and what (other than the user or the model) would show the result is right. Then rewrite the prompt to ask for exactly that. USE WHEN: /be-ambitious, \"be ambitious\", \"make this prompt deeper\", \"what would an expert do here\", \"raise the bar on this task\", \"rewrite my prompt like a pro would ask it\". NOT FOR: expanding scope, adding features, or general prompt polishing for tone or length.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "be-delusional",
+      "source": "./be-delusional",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Take any task or improvement idea and push the target by an order of magnitude—turning tame, incremental prompts into aggressive, concrete, verifiable asks in the spirit of Lauren Tan's (@poteto) \"your prompts should feel a little delusional.\" Names the modest ceiling baked into the request, escalates the target by 10x–100x (or to radical subtraction, total systematization, or formal proof) paired with a hard invariant and an objective proof bar, then rewrites the prompt and stops for approval. USE WHEN: /be-delusional, \"be delusional\", \"10x this\", \"100x this prompt\", \"push this way harder\", \"make this prompt more aggressive\", \"order of magnitude version\". NOT FOR: routine mechanical edits, unrelated feature bloat/scope creep, or tasks where a minimal conservative patch is required.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "codex-dynamic-workflows",
+      "source": "./codex-dynamic-workflows",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Design a multi-agent workflow for a complex task when the user requests dynamic orchestration.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "codex-relay",
+      "source": "./codex-relay",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Open one new native Codex task with a compact handoff, end this turn, and receive a single completion or blocker message back. Use when the user invokes $codex-relay and asks to open a new task, optionally naming a model or reasoning effort.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "explain-this",
+      "source": "./explain-this",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Explain any digital artifact — a paper, PDF, article, code diff, or codebase — so the person actually understands it, not just skims it. Explanations are shaped by a persistent learner profile, gated by comprehension quizzes, and feed a spaced-repetition review loop. USE WHEN: explain this, explain this paper / PDF / article / diff / repo, help me understand this, what does this mean, what is this really saying, break this down, walk me through this, quiz me, review my cards, explain-this review, explain-this interview. NOT FOR: plain summarization when the user only wants a TL;DR, writing new content, or reviewing code for defects.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "fable-5-2-prompt-audit",
+      "source": "./fable-5-2-prompt-audit",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Audit the prompts and instructions in a project for lines written for earlier Claude models that Anthropic says to reconsider on Claude Fable 5.2: standing delegation rules, token budgets written into the prompt, harness code that edits earlier turns, \"treat that answer as done\" lines, think-less instructions, hard style limits, and cautions that have piled up in notes and memory. Reports each finding with file and line, the guidance it conflicts with, and a proposed change; edits nothing without approval. USE WHEN: \"audit my prompts for Fable 5.2\", \"review my instructions for Fable 5.2\", \"migrate my prompts / system prompt / skills / CLAUDE.md to Fable 5.2\", \"which of my instructions were written for an older model\", fable-5-2-prompt-audit. NOT FOR: general CLAUDE.md or prompt quality improvement, writing new prompts, API parameter migration, or tuning effort levels.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "move-37",
+      "source": "./move-37",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Step back from a proposed solution to the underlying problem, ban the obvious high-prior answers, search across orthogonal structural axes, and filter for a low-prior, high-leverage \"Move 37\" that beats the conventional baseline. Stops for the user to choose before executing. USE WHEN: /move-37, \"give me a Move 37\", \"reframe this problem\", \"what am I missing here\", \"propose unconventional approaches\", \"don't just implement my first idea\". NOT FOR: routine mechanical edits, formatting, or tasks where the approach is already settled.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
     }
   ]
 }
