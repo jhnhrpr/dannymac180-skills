@@ -95,7 +95,7 @@
       "skills": [
         "./"
       ],
-      "description": "Turn a task or prompt into a deeper version of itself, not a bigger one. Before rewriting, say what a top professional in the field would do that the user isn't asking for, the rawest source material they would start from, the specific methods and tools they would use, and what (other than the user or the model) would show the result is right. Then rewrite the prompt to ask for exactly that. USE WHEN: /be-ambitious, \"be ambitious\", \"make this prompt deeper\", \"what would an expert do here\", \"raise the bar on this task\", \"rewrite my prompt like a pro would ask it\". NOT FOR: expanding scope, adding features, or general prompt polishing for tone or length.",
+      "description": "Turn a task or prompt into a deeper version of itself, not a bigger one. Before rewriting, names what a top pro would add, the rawest source material, specific methods/tools, and an external check proving it's right, then rewrites the prompt and stops. USE WHEN: /be-ambitious, \"be ambitious\", \"make this prompt deeper\", \"what would an expert do here\", \"raise the bar\". NOT FOR: expanding scope, adding features, or tone/length polishing.",
       "keywords": [
         "auto-added"
       ],
@@ -108,7 +108,7 @@
       "skills": [
         "./"
       ],
-      "description": "Take any task or improvement idea and push the target by an order of magnitude—turning tame, incremental prompts into aggressive, concrete, verifiable asks in the spirit of Lauren Tan's (@poteto) \"your prompts should feel a little delusional.\" Names the modest ceiling baked into the request, escalates the target by 10x–100x (or to radical subtraction, total systematization, or formal proof) paired with a hard invariant and an objective proof bar, then rewrites the prompt and stops for approval. USE WHEN: /be-delusional, \"be delusional\", \"10x this\", \"100x this prompt\", \"push this way harder\", \"make this prompt more aggressive\", \"order of magnitude version\". NOT FOR: routine mechanical edits, unrelated feature bloat/scope creep, or tasks where a minimal conservative patch is required.",
+      "description": "Push any task or improvement by an order of magnitude—turning tame prompts into bold, verifiable asks inspired by @poteto. Names the tame ceiling, escalates 10x–100x (metric leap, radical subtraction, total systematization, or formal proof) with a hard invariant and objective proof bar, rewrites the prompt, and stops. USE WHEN: /be-delusional, \"be delusional\", \"10x/100x this\", \"push this harder\". NOT FOR: routine edits, scope bloat, or conservative patches.",
       "keywords": [
         "auto-added"
       ],
@@ -121,7 +121,7 @@
       "skills": [
         "./"
       ],
-      "description": "Break dual conservatism (both yours and the model's) on any project, task, roadmap, or backlog by mentally modeling your agent as a superintelligence paired with a 4-layer anti-slop verification harness. Runs Addy Osmani's ÷30 constraint triage (Real, Inherited, Verification), upgrades the plan to a 10x–100x play with upfront kill criteria, outputs an unscripted goal + guardrails + Definition of Done prompt, and maintains an IMPOSSIBLE.md log in the repo when ambitious runs hit a wall. USE WHEN: /be-superintelligent, \"be superintelligent\", \"divide by 30\", \"move the machines\", \"push this roadmap\", \"why not tomorrow\", \"log to IMPOSSIBLE.md\", \"rerun IMPOSSIBLE.md\". NOT FOR: trivial one-line edits, formatting fixes, or tasks where you only want deeper domain craft (/be-ambitious), a single-axis metric leap (/be-delusional), or an architectural reframe (/move-37).",
+      "description": "Break dual conservatism on any project, task, roadmap, or backlog by modeling your agent as a superintelligence with a 4-layer anti-slop harness. Runs Addy Osmani's ÷30 constraint triage, picks a 10x–100x play with kill criteria, emits an unscripted prompt, and logs/reruns ceilings in IMPOSSIBLE.md. USE WHEN: /be-superintelligent, \"divide by 30\", \"move the machines\", \"why not tomorrow\", \"log/rerun IMPOSSIBLE.md\". NOT FOR: tiny edits, craft depth (/be-ambitious), or reframing (/move-37).",
       "keywords": [
         "auto-added"
       ],
@@ -160,7 +160,7 @@
       "skills": [
         "./"
       ],
-      "description": "Explain any digital artifact — a paper, PDF, article, code diff, or codebase — so the person actually understands it, not just skims it. Explanations are shaped by a persistent learner profile, gated by comprehension quizzes, and feed a spaced-repetition review loop. USE WHEN: explain this, explain this paper / PDF / article / diff / repo, help me understand this, what does this mean, what is this really saying, break this down, walk me through this, quiz me, review my cards, explain-this review, explain-this interview. NOT FOR: plain summarization when the user only wants a TL;DR, writing new content, or reviewing code for defects.",
+      "description": "Explain any digital artifact (paper, PDF, article, diff, or codebase) so you truly understand it, shaped by a persistent learner profile, comprehension quizzes, and spaced-repetition review. USE WHEN: explain this, explain this paper/PDF/article/diff/repo, help me understand, break this down, quiz me, review my cards, explain-this review/interview. NOT FOR: quick TL;DR summaries, writing new content, or code defect reviews.",
       "keywords": [
         "auto-added"
       ],
@@ -173,7 +173,7 @@
       "skills": [
         "./"
       ],
-      "description": "Audit the prompts and instructions in a project for lines written for earlier Claude models that Anthropic says to reconsider on Claude Fable 5.2: standing delegation rules, token budgets written into the prompt, harness code that edits earlier turns, \"treat that answer as done\" lines, think-less instructions, hard style limits, and cautions that have piled up in notes and memory. Reports each finding with file and line, the guidance it conflicts with, and a proposed change; edits nothing without approval. USE WHEN: \"audit my prompts for Fable 5.2\", \"review my instructions for Fable 5.2\", \"migrate my prompts / system prompt / skills / CLAUDE.md to Fable 5.2\", \"which of my instructions were written for an older model\", fable-5-2-prompt-audit. NOT FOR: general CLAUDE.md or prompt quality improvement, writing new prompts, API parameter migration, or tuning effort levels.",
+      "description": "Audit project prompts and instructions for lines written for earlier Claude models that Anthropic says to reconsider on Claude Fable 5.2 (delegation rules, prompt token budgets, turn-editing harnesses, think-less lines, hard style caps). Reports file, line, rationale, and proposed edit without changing files. USE WHEN: audit/review/migrate prompts or CLAUDE.md for Fable 5.2, fable-5-2-prompt-audit. NOT FOR: general prompt writing or effort tuning.",
       "keywords": [
         "auto-added"
       ],
@@ -186,7 +186,7 @@
       "skills": [
         "./"
       ],
-      "description": "Step back from a proposed solution to the underlying problem, ban the obvious high-prior answers, search across orthogonal structural axes, and filter for a low-prior, high-leverage \"Move 37\" that beats the conventional baseline. Stops for the user to choose before executing. USE WHEN: /move-37, \"give me a Move 37\", \"reframe this problem\", \"what am I missing here\", \"propose unconventional approaches\", \"don't just implement my first idea\". NOT FOR: routine mechanical edits, formatting, or tasks where the approach is already settled.",
+      "description": "Step back from a proposed solution to the real problem, ban obvious high-prior answers, search five orthogonal structural axes, and filter for a grounded \"Move 37\" that beats the baseline. Stops for you to choose before executing. USE WHEN: /move-37, \"give me a Move 37\", \"reframe this problem\", \"what am I missing\", \"unconventional approaches\". NOT FOR: routine edits, formatting, or settled architectures.",
       "keywords": [
         "auto-added"
       ],
