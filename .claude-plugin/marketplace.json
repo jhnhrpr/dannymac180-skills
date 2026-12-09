@@ -222,6 +222,19 @@
       "category": "productivity"
     },
     {
+      "name": "harness-audit",
+      "source": "./harness-audit",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Audit any agent harness (loop mechanics, tools, sub-agent orchestration, context management, resource signals, and request settings) for anti-patterns and stale workarounds written for older models, across any LLM provider or framework. Reports findings with file:line, provenance, and confidence plus a proposed diff without editing files. Use when auditing an agent harness, unhobbling an agent loop, or recalibrating harness code after a model upgrade.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "move-37",
       "source": "./move-37",
       "strict": false,
@@ -229,6 +242,19 @@
         "./"
       ],
       "description": "Step back from a proposed solution to the real problem, ban obvious high-prior answers, search five orthogonal structural axes, and filter for a grounded \"Move 37\" that beats the baseline. Stops for you to choose before executing. USE WHEN: /move-37, \"give me a Move 37\", \"reframe this problem\", \"what am I missing\", \"unconventional approaches\". NOT FOR: routine edits, formatting, or settled architectures.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "prompt-audit",
+      "source": "./prompt-audit",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Audit prompts, tool descriptions, and agent instruction files (AGENTS.md, CLAUDE.md, GEMINI.md, .cursorrules, skills, rules, subagent definitions, and system prompts in code) for dated prompting patterns, stale facts, and contradictions across any LLM provider or coding harness. Reports findings with file:line, rationale, and confidence plus a proposed diff without editing files. Use when auditing prompts, cleaning up agent instructions, or calibrating prompts after a model upgrade.",
       "keywords": [
         "auto-added"
       ],
