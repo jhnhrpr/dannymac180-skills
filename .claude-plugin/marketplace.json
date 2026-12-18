@@ -183,6 +183,19 @@
       "category": "productivity"
     },
     {
+      "name": "discover-your-genius",
+      "source": "./discover-your-genius",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Help someone discover a recurring creative strength in work they choose to share or through a short interview. Use when they ask to find their creative genius, understand what they keep making, or reconnect with inspiration beyond audience metrics. After their feedback, co-create a personal touchstone, a seven-day experiment and optionally an interactive portrait.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "earn-your-tokens",
       "source": "./earn-your-tokens",
       "strict": false,
