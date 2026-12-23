@@ -235,6 +235,19 @@
       "category": "productivity"
     },
     {
+      "name": "go-deeper",
+      "source": "./go-deeper",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Explore a project, pursuit, decision or lived experience through a dialogue between the user's existing material and what they notice or feel now. Use when the user asks to go deeper into something meaningful, uncover overlooked possibilities, or continue such an inquiry. For a routine request for more detail, simply answer it.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "harness-audit",
       "source": "./harness-audit",
       "strict": false,
