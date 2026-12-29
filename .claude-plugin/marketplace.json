@@ -209,6 +209,19 @@
       "category": "productivity"
     },
     {
+      "name": "empirical-research",
+      "source": "./empirical-research",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Decide whether a proposal fits the project's principles and goals using observable evidence. Use for new feature asks, architecture choices, dependency or tool adoption, and \"should we do X?\" questions. Skip trivial edits and questions a single direct lookup can answer.",
+      "keywords": [
+        "auto-added"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "explain-this",
       "source": "./explain-this",
       "strict": false,
